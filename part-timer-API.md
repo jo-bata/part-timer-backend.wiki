@@ -1,5 +1,3 @@
-# part-timer API
-
 Welcome to the part-timer-backend wiki!
 
 ## HOST
